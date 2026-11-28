@@ -43,8 +43,8 @@ I enjoy building collaborative robots (cobots), full-stack applications, and exp
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kchurc10&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Kurt's GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kchurc10&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=kchurc10&show_icons=true&theme=tokyonight&hide_border=true" alt="Kurt's GitHub stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kchurc10&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 </p>
 
 <p align="center">
