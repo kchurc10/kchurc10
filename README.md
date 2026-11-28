@@ -11,6 +11,8 @@ I enjoy building collaborative robots (cobots), full-stack applications, and exp
 - Frameworks/Tools: Django, .NET 8, ASP.NET MVC, TailwindCSS, Git, PostgreSQL
 - Platforms: GitHub, Visual Studio, VS Code, TinkerCAD
 - Dev Concepts: REST APIs, MVC, database design, version control, test-driven development
+- Web Design: Semantic HTML, responsive layouts, CSS box model & resets, typography, accessibility
+- AI Dev Tools: Claude Code, AI-assisted development & prompt engineering
 
 ### 🎯 Hobbies
 - Robotics projects 🤖  
